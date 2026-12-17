@@ -20,9 +20,9 @@ redirect_from:
 Chao Ren, an Associate Research Professor with the College of Electronics and Information Engineering, Sichuan University, Chengdu, China. 
 He received the Ph.D. degree in Communication and Information System from Sichuan University, Chengdu, China, in 2017. 
 His current research interests include inverse problems in image and video processing.
-He has published more than 90 papers in SCI journals and international conferences. 
+He has published more than 100 papers in SCI journals and international conferences. 
 Among them, over 40 high-level papers as the first or corresponding author were published in top-tier venues, including 
-CVPR, ICCV, NeurIPS, ECCV, ACMMM, and IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 
+CVPR, ICCV, NeurIPS, ICLR, ECCV, ACMMM, and IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 
 IEEE Transactions on Image Processing (TIP), IEEE Transactions on Cybernetics (TCYB), IEEE Transactions on Multimedia (TMM), 
 IEEE Transactions on Circuits and Systems for Video Technology (TCSVT), IEEE Transactions on Neural Networks and Learning Systems (TNNLS), and 
 IEEE Transactions on Industrial Informatics (TII), etc. He has served as ACs for multiple conferences, such as ICLR, ICML.
@@ -49,6 +49,7 @@ He has received the Huawei Spark Award and was selected for the National Post-Do
 <body>
 
 <div class="scroll-box">
+    <p>- 2026.12.17: 🎉🎉🎉 One paper was accepted by ICLR. Congratulations to Xiaofeng Wang 👏👏👏. </p>
     <p>- 2026.11.08: 🎉🎉🎉 One paper was accepted by PR. Congratulations to Mingyang Li 👏👏👏. </p>
     <p>- 2026.10.24: 🎉🎉🎉 One paper was accepted by TMM. Congratulations to Xiao Liu 👏👏👏. </p>
     <p>- 2026.10.21: 🎉🎉🎉 I was Invited to serve as an AC for ICML. </p>
@@ -88,6 +89,35 @@ He has received the Huawei Spark Award and was selected for the National Post-Do
 ## <center> 🤗🤗🤗 <font color="#4A708B"> 2026 </font> 🤗🤗🤗 </center>
 
 <hr />
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/publications2/ICLR-2027-Xiaofeng Wang.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1"> 
+
+[Learning Instance-Adaptive Coupled-Axis Relation Prompts for All-in-One Image Restoration](https://openreview.net/forum?id=nZmCdkGowC&noteId=5daj84ip4a)
+
+<span style="color: #BA625F;">Xiaofeng Wang, Xiao Liu, Qingqing Fang, Yuhan Zhao, <strong>Chao Ren</strong><sup>✉</sup></span>
+
+*International Conference on Learning Representations 2027 (ICLR 2027)*
+
+<div style="display: flex; gap: 10px; align-items: center;">
+  <span>
+    <a href="https://openreview.net/forum?id=nZmCdkGowC&noteId=5daj84ip4a" 
+       style="display: inline-block; padding: 4px 12px; background-color: #f8f9fa; color: #0366d6; text-decoration: none; border: 1px solid #d1d5da; border-radius: 6px; font-size: 14px; font-weight: 500;">
+      Paper
+    </a>
+    <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
+  </span>
+  <span>
+    <a href="https://arxiv.org/pdf/2603.05940"
+       style="display: inline-block; padding: 4px 12px; background-color: #f8f9fa; color: #0366d6; text-decoration: none; border: 1px solid #d1d5da; border-radius: 6px; font-size: 14px; font-weight: 500;">
+      Codes
+    </a>
+    <strong><span class='show_paper_citations' data=''></span></strong>
+  </span>
+</div>
+ <strong><span class='show_paper_citations' data=''></span></strong>
+</div></div>
+
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">PR 2026</div><img src='images/publications2/PR-2026-Mingyang Li.webp' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1"> 
