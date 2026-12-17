@@ -86,7 +86,7 @@ He has received the Huawei Spark Award and was selected for the National Post-Do
 
 <hr />
 
-## <center> 🤗🤗🤗 <font color="#4A708B"> 2026 </font> 🤗🤗🤗 </center>
+## <center> 🤗🤗🤗 <font color="#4A708B"> 2027 </font> 🤗🤗🤗 </center>
 
 <hr />
 
@@ -118,6 +118,11 @@ He has received the Huawei Spark Award and was selected for the National Post-Do
  <strong><span class='show_paper_citations' data=''></span></strong>
 </div></div>
 
+<hr />
+
+## <center> 🤗🤗🤗 <font color="#4A708B"> 2026 </font> 🤗🤗🤗 </center>
+
+<hr />
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">PR 2026</div><img src='images/publications2/PR-2026-Mingyang Li.webp' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1"> 
